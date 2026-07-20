@@ -50,23 +50,13 @@ Nossa infraestrutura baseia-se em uma arquitetura de Microsserviços e no modelo
 
 ---
 
-## 👥 Equipe de Gestão (2025)
-
-*   **Prof. Dr. Alexandre do Carmo:** Telecomunicações, Espaço Inteligente, Arquitetura IS, Orquestração e Observabilidade.
-*   **Állefe Amorim:** Microsserviços, Visão Computacional, YOLO, Reconstrução 3D e VANTs.
-*   **Rafaela Crise:** Kubernetes, Microsserviços, Visão Computacional e Python.
-*   **Joab Lima:** Microsserviços, Visão Computacional, YOLO e Python.
-*   **Junior Oliveira:** Microsserviços/Docker, ArUco, Visão Computacional, Python e Automação.
-
----
-
 ## 🤝 Parcerias
 Atman Systems | Looste | RNP | University of Bristol | Vixsystem
 
 ---
 
 ## 📬 Contato
-*   **Email:** labsea.gua@ifes.edu.br | labsea.gua@gmail.com
+*   **Email:** labsea.gua@gmail.com
 *   **Instagram:** [@labsea.gua](https://instagram.com/labsea.gua)
 *   **LinkedIn:** LabSEA
 *   **Localização:** Instituto Federal do Espírito Santo (IFES) - Campus Guarapari
