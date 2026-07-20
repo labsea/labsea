@@ -1,4 +1,4 @@
-<h1 align="center">LabSEA - Laboratório de Soluções e Estudos Avançados</h1>
+"""<h1 align="center">LabSEA - Laboratório de Soluções e Estudos Avançados</h1>
 <h3 align="center">Instituto Federal do Espírito Santo (IFES) - Campus Guarapari</h3>
 
 <p align="center">
@@ -58,11 +58,6 @@ Atman Systems | Looste | RNP | University of Bristol | Vixsystem
 ## 📬 Contato
 *   **Email:** labsea.gua@gmail.com
 *   **Instagram:** [@labsea.gua](https://instagram.com/labsea.gua)
-*   **LinkedIn:** LabSEA
+*   **LinkedIn:** [LabSEA](https://www.linkedin.com/in/labsea-ifes-guarapari-b13684409)
 *   **Localização:** Instituto Federal do Espírito Santo (IFES) - Campus Guarapari
 """
-
-with open("README.md", "w", encoding="utf-8") as f:
-    f.write(readme_content)
-
-print("README.md generated successfully.")
