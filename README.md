@@ -1,4 +1,4 @@
-readme_content = """<h1 align="center">LabSEA - Soluções e Estudos Avançados</h1>
+<h1 align="center">LabSEA - Soluções e Estudos Avançados</h1>
 <h3 align="center">Instituto Federal do Espírito Santo (IFES) - Campus Guarapari</h3>
 
 <p align="center">
